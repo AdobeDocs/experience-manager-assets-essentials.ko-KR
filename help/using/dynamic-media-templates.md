@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Dynamic Media 템플릿{#dynamic-media-templates}
 
@@ -27,7 +27,7 @@ ht-degree: 99%
 >id="assets_dm_templates"
 >title="Dynamic Media 템플릿 관리"
 >abstract="사용하기 쉬운 WYSIWYG 인터페이스로 이미지와 텍스트 배너를 빠르게 만들어 개인화하고, 모든 퍼스트파티 또는 서드파티 애플리케이션에 Dynamic Media URL을 임베드하여 참여도 높은 경험을 유도할 수 있습니다. 시도해 보십시오!"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="비디오 시청"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="비디오 시청"
 
 WYSIWYG 템플릿 편집기를 사용하여 Dynamic Media 템플릿을 만들고 여러 이미지 및 텍스트 레이어를 포함하여 배너 및 전단을 빠르게 만들고 다운스트림 애플리케이션에서 사용합니다. 템플릿에 포함된 이미지 및 텍스트 레이어에 매개변수를 추가하고 [Dynamic Media URL](https://experienceleague.adobe.com/ko/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media)을 사용하여 해당 레이어의 값을 실시간으로 업데이트할 수도 있습니다.
 
